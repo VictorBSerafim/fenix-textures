@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "chestpackfenix:block/gold_barrel_bottom",
+    "side": "chestpackfenix:block/gold_barrel_side",
+    "top": "chestpackfenix:block/gold_barrel_top_open"
+  }
+}

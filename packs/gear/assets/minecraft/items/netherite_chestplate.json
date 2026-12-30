@@ -1,0 +1,200 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "cases": [
+      {
+        "when": "enderitefenix:gold_chestplate",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:trim_material",
+          "cases": [
+            { "when": "minecraft:quartz", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/gold_chestplate_quartz" } },
+            { "when": "minecraft:iron", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/gold_chestplate_iron" } },
+            { "when": "minecraft:netherite", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/gold_chestplate_netherite" } },
+            { "when": "minecraft:redstone", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/gold_chestplate_redstone" } },
+            { "when": "minecraft:copper", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/gold_chestplate_copper" } },
+            { "when": "minecraft:gold", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/gold_chestplate_gold" } },
+            { "when": "minecraft:emerald", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/gold_chestplate_emerald" } },
+            { "when": "minecraft:diamond", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/gold_chestplate_diamond" } },
+            { "when": "minecraft:lapis", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/gold_chestplate_lapis" } },
+            { "when": "minecraft:amethyst", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/gold_chestplate_amethyst" } },
+            { "when": "minecraft:resin", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/gold_chestplate_resin" } }
+          ],
+          "fallback": { "type": "minecraft:model", "model": "enderitefenix:item/gold_chestplate" }
+        }
+      },
+      {
+        "when": "enderitefenix:diamond_chestplate",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:trim_material",
+          "cases": [
+            { "when": "minecraft:quartz", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/diamond_chestplate_quartz" } },
+            { "when": "minecraft:iron", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/diamond_chestplate_iron" } },
+            { "when": "minecraft:netherite", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/diamond_chestplate_netherite" } },
+            { "when": "minecraft:redstone", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/diamond_chestplate_redstone" } },
+            { "when": "minecraft:copper", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/diamond_chestplate_copper" } },
+            { "when": "minecraft:gold", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/diamond_chestplate_gold" } },
+            { "when": "minecraft:emerald", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/diamond_chestplate_emerald" } },
+            { "when": "minecraft:diamond", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/diamond_chestplate_diamond" } },
+            { "when": "minecraft:lapis", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/diamond_chestplate_lapis" } },
+            { "when": "minecraft:amethyst", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/diamond_chestplate_amethyst" } },
+            { "when": "minecraft:resin", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/diamond_chestplate_resin" } }
+          ],
+          "fallback": { "type": "minecraft:model", "model": "enderitefenix:item/diamond_chestplate" }
+        }
+      },
+      {
+        "when": "enderitefenix:diamond_winged_chestplate",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:trim_material",
+          "cases": [
+            { "when": "minecraft:quartz", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/diamond_winged_chestplate_quartz" } },
+            { "when": "minecraft:iron", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/diamond_winged_chestplate_iron" } },
+            { "when": "minecraft:netherite", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/diamond_winged_chestplate_netherite" } },
+            { "when": "minecraft:redstone", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/diamond_winged_chestplate_redstone" } },
+            { "when": "minecraft:copper", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/diamond_winged_chestplate_copper" } },
+            { "when": "minecraft:gold", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/diamond_winged_chestplate_gold" } },
+            { "when": "minecraft:emerald", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/diamond_winged_chestplate_emerald" } },
+            { "when": "minecraft:diamond", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/diamond_winged_chestplate_diamond" } },
+            { "when": "minecraft:lapis", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/diamond_winged_chestplate_lapis" } },
+            { "when": "minecraft:amethyst", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/diamond_winged_chestplate_amethyst" } },
+            { "when": "minecraft:resin", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/diamond_winged_chestplate_resin" } }
+          ],
+          "fallback": { "type": "minecraft:model", "model": "enderitefenix:item/diamond_winged_chestplate" }
+        }
+      },
+      {
+        "when": "enderitefenix:winged_chestplate",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:trim_material",
+          "cases": [
+            { "when": "minecraft:quartz", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/winged_chestplate_quartz" } },
+            { "when": "minecraft:iron", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/winged_chestplate_iron" } },
+            { "when": "minecraft:netherite", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/winged_chestplate_netherite" } },
+            { "when": "minecraft:redstone", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/winged_chestplate_redstone" } },
+            { "when": "minecraft:copper", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/winged_chestplate_copper" } },
+            { "when": "minecraft:gold", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/winged_chestplate_gold" } },
+            { "when": "minecraft:emerald", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/winged_chestplate_emerald" } },
+            { "when": "minecraft:diamond", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/winged_chestplate_diamond" } },
+            { "when": "minecraft:lapis", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/winged_chestplate_lapis" } },
+            { "when": "minecraft:amethyst", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/winged_chestplate_amethyst" } },
+            { "when": "minecraft:resin", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/winged_chestplate_resin" } }
+          ],
+          "fallback": { "type": "minecraft:model", "model": "enderitefenix:item/winged_chestplate" }
+        }
+      },
+      {
+        "when": "enderitefenix:chestplate",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:trim_material",
+          "cases": [
+            { "when": "minecraft:quartz", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/chestplate_quartz" } },
+            { "when": "minecraft:iron", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/chestplate_iron" } },
+            { "when": "minecraft:netherite", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/chestplate_netherite" } },
+            { "when": "minecraft:redstone", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/chestplate_redstone" } },
+            { "when": "minecraft:copper", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/chestplate_copper" } },
+            { "when": "minecraft:gold", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/chestplate_gold" } },
+            { "when": "minecraft:emerald", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/chestplate_emerald" } },
+            { "when": "minecraft:diamond", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/chestplate_diamond" } },
+            { "when": "minecraft:lapis", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/chestplate_lapis" } },
+            { "when": "minecraft:amethyst", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/chestplate_amethyst" } },
+            { "when": "minecraft:resin", "model": { "type": "minecraft:model", "model": "enderitefenix:item/trimmed/chestplate_resin" } }
+          ],
+          "fallback": { "type": "minecraft:model", "model": "enderitefenix:item/chestplate" }
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:select",
+      "cases": [
+        {
+          "model": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/netherite_chestplate_quartz_trim"
+          },
+          "when": "minecraft:quartz"
+        },
+        {
+          "model": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/netherite_chestplate_iron_trim"
+          },
+          "when": "minecraft:iron"
+        },
+        {
+          "model": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/netherite_chestplate_netherite_trim"
+          },
+          "when": "minecraft:netherite"
+        },
+        {
+          "model": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/netherite_chestplate_redstone_trim"
+          },
+          "when": "minecraft:redstone"
+        },
+        {
+          "model": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/netherite_chestplate_copper_trim"
+          },
+          "when": "minecraft:copper"
+        },
+        {
+          "model": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/netherite_chestplate_gold_trim"
+          },
+          "when": "minecraft:gold"
+        },
+        {
+          "model": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/netherite_chestplate_emerald_trim"
+          },
+          "when": "minecraft:emerald"
+        },
+        {
+          "model": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/netherite_chestplate_diamond_trim"
+          },
+          "when": "minecraft:diamond"
+        },
+        {
+          "model": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/netherite_chestplate_lapis_trim"
+          },
+          "when": "minecraft:lapis"
+        },
+        {
+          "model": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/netherite_chestplate_amethyst_trim"
+          },
+          "when": "minecraft:amethyst"
+        },
+        {
+          "model": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/netherite_chestplate_resin_trim"
+          },
+          "when": "minecraft:resin"
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "minecraft:item/netherite_chestplate"
+      },
+      "property": "minecraft:trim_material"
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "cases": [
+      {
+        "when": "iron",
+        "model": { "type": "minecraft:model", "model": "chestpackfenix:block/iron_barrel" }
+      },
+      {
+        "when": "gold",
+        "model": { "type": "minecraft:model", "model": "chestpackfenix:block/gold_barrel" }
+      },
+      {
+        "when": "diamond",
+        "model": { "type": "minecraft:model", "model": "chestpackfenix:block/diamond_barrel" }
+      }
+    ],
+    "fallback": { "type": "minecraft:model", "model": "minecraft:block/barrel" }
+  }
+}

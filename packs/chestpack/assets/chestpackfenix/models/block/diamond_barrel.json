@@ -1,0 +1,8 @@
+{
+  "parent": "minecraft:block/cube_bottom_top",
+  "textures": {
+    "bottom": "chestpackfenix:block/diamond_barrel_bottom",
+    "side": "chestpackfenix:block/diamond_barrel_side",
+    "top": "chestpackfenix:block/diamond_barrel_top"
+  }
+}

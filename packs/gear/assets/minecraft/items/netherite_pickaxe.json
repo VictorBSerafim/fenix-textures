@@ -1,0 +1,24 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "cases": [
+      {
+        "when": "enderitefenix:gold_pickaxe",
+        "model": { "type": "minecraft:model", "model": "enderitefenix:item/gold_pickaxe" }
+      },
+      {
+        "when": "enderitefenix:diamond_pickaxe",
+        "model": { "type": "minecraft:model", "model": "enderitefenix:item/diamond_pickaxe" }
+      },
+      {
+        "when": "enderitefenix:pickaxe",
+        "model": { "type": "minecraft:model", "model": "enderitefenix:item/pickaxe" }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/netherite_pickaxe"
+    }
+  }
+}

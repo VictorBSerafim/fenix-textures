@@ -1,0 +1,38 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "cases": [
+      {
+        "when": "excaliburfenix:excalibur",
+        "model": {
+          "type": "minecraft:range_dispatch",
+          "property": "minecraft:cooldown",
+          "entries": [
+            { "threshold": 0.001, "model": { "type": "minecraft:model", "model": "excaliburfenix:item/excalibur_recharging_3" } },
+            { "threshold": 0.33, "model": { "type": "minecraft:model", "model": "excaliburfenix:item/excalibur_recharging_2" } },
+            { "threshold": 0.66, "model": { "type": "minecraft:model", "model": "excaliburfenix:item/excalibur_recharging_1" } }
+          ],
+          "fallback": { "type": "minecraft:model", "model": "excaliburfenix:item/excalibur" }
+        }
+      },
+      {
+        "when": "excaliburfenix:awakened",
+        "model": {
+          "type": "minecraft:range_dispatch",
+          "property": "minecraft:cooldown",
+          "entries": [
+            { "threshold": 0.001, "model": { "type": "minecraft:model", "model": "excaliburfenix:item/excalibur_awakened_recharging_3" } },
+            { "threshold": 0.33, "model": { "type": "minecraft:model", "model": "excaliburfenix:item/excalibur_awakened_recharging_2" } },
+            { "threshold": 0.66, "model": { "type": "minecraft:model", "model": "excaliburfenix:item/excalibur_awakened_recharging_1" } }
+          ],
+          "fallback": { "type": "minecraft:model", "model": "excaliburfenix:item/excalibur_awakened" }
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/iron_sword"
+    }
+  }
+}

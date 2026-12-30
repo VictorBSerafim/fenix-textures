@@ -1,0 +1,5 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": { "layer0": "chestpackfenix:item/backpack_gold_ender_chest" },
+  "display": { "firstperson_lefthand": { "translation": [80, 0, 0] } }
+}

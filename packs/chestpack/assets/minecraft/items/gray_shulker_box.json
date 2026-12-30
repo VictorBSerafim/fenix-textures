@@ -1,0 +1,76 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "cases": [
+      {
+        "when": "iron",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:special",
+              "base": "minecraft:item/gray_shulker_box",
+              "model": {
+                "type": "minecraft:shulker_box",
+                "texture": "minecraft:shulker_gray"
+              }
+            },
+            {
+              "type": "minecraft:model",
+              "model": "chestpackfenix:item/iron_shulker_box_trim"
+            }
+          ]
+        }
+      },
+      {
+        "when": "gold",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:special",
+              "base": "minecraft:item/gray_shulker_box",
+              "model": {
+                "type": "minecraft:shulker_box",
+                "texture": "minecraft:shulker_gray"
+              }
+            },
+            {
+              "type": "minecraft:model",
+              "model": "chestpackfenix:item/gold_shulker_box_trim"
+            }
+          ]
+        }
+      },
+      {
+        "when": "diamond",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:special",
+              "base": "minecraft:item/gray_shulker_box",
+              "model": {
+                "type": "minecraft:shulker_box",
+                "texture": "minecraft:shulker_gray"
+              }
+            },
+            {
+              "type": "minecraft:model",
+              "model": "chestpackfenix:item/diamond_shulker_box_trim"
+            }
+          ]
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:special",
+      "base": "minecraft:item/gray_shulker_box",
+      "model": {
+        "type": "minecraft:shulker_box",
+        "texture": "minecraft:shulker_gray"
+      }
+    }
+  }
+}

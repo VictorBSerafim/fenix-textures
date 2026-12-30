@@ -1,0 +1,9 @@
+{
+  "parent": "chestpackfenix:item/worn_iron_barrel",
+  "textures": {
+    "0": "chestpackfenix:block/gold_barrel_bottom",
+    "1": "chestpackfenix:block/gold_barrel_side",
+    "2": "chestpackfenix:block/gold_barrel_top",
+    "particle": "chestpackfenix:block/gold_barrel_bottom"
+  }
+}

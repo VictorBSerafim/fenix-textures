@@ -1,0 +1,4 @@
+{
+  "parent": "excaliburfenix:item/excalibur_awakened",
+  "textures": { "light": "excaliburfenix:item/excalibur_awakened_recharging_3" }
+}

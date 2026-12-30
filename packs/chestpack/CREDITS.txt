@@ -1,0 +1,17 @@
+Chestpack Fenix textures: larger chests
+Distributed under the GNU General Public License v3.0, see LICENSE.txt.
+
+Chest textures: Iron Chests, by progwml6, cpw and contributors (GPL-3.0)
+  https://github.com/progwml6/ironchest
+  textures/entity/chest/{iron,gold,diamond}.png are unchanged copies of textures/model/*_chest.png.
+  textures/block/{iron,gold,diamond}_chest.png are the same images, used by the chest models.
+  textures/block/*_chest_*.png and the chest in textures/item/* are cut from them. Changed on 2026-12-28.
+
+Backpack model, straps and icon: Chestpack Backpacks, by RedSyven (MIT, see LICENSE-chestpack-original.txt)
+  https://modrinth.com/datapack/chestpack-backpacks
+
+Barrel, ender chest and shulker box textures: made for this plugin, with metal trim over the normal Minecraft textures (Mojang)
+  The chest on boats and the bundle buckles are made for this plugin, over the normal Minecraft icons.
+  The ender chest trim comes from the Iron Chests textures above.
+  The larger trapped chests are the Iron Chests textures above with a red latch.
+  textures/block and textures/item files with barrel, ender_chest or shulker_box in the name, and textures/entity/chest/*_ender.png.

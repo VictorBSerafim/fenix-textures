@@ -1,0 +1,71 @@
+{
+  "textures": {
+    "lid": "chestpackfenix:block/gold_shulker_box_lid",
+    "base": "chestpackfenix:block/gold_shulker_box_base",
+    "top": "chestpackfenix:block/gold_shulker_box_top",
+    "bottom": "chestpackfenix:block/gold_shulker_box_bottom",
+    "side": "chestpackfenix:block/gold_shulker_box_side",
+    "particle": "chestpackfenix:block/gold_shulker_box_side"
+  },
+  "elements": [
+    {
+      "from": [
+        0.0,
+        4.0,
+        0.0
+      ],
+      "to": [
+        16.0,
+        16.0,
+        16.0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0.0,
+            16,
+            12.0
+          ],
+          "texture": "#lid"
+        },
+        "south": {
+          "uv": [
+            0,
+            0.0,
+            16,
+            12.0
+          ],
+          "texture": "#lid"
+        },
+        "east": {
+          "uv": [
+            0,
+            0.0,
+            16,
+            12.0
+          ],
+          "texture": "#lid"
+        },
+        "west": {
+          "uv": [
+            0,
+            0.0,
+            16,
+            12.0
+          ],
+          "texture": "#lid"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            16,
+            16
+          ],
+          "texture": "#top"
+        }
+      }
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:display_context",
+    "cases": [
+      {
+        "when": ["gui", "fixed"],
+        "model": { "type": "minecraft:model", "model": "chestpackfenix:item/backpack_diamond_ender_chest" }
+      }
+    ],
+    "fallback": { "type": "minecraft:model", "model": "chestpackfenix:item/worn_diamond_ender_chest" }
+  }
+}

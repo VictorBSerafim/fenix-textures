@@ -1,0 +1,28 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "cases": [
+      {
+        "when": "enderitefenix:gold_template",
+        "model": { "type": "minecraft:model", "model": "enderitefenix:item/gold_template" }
+      },
+      {
+        "when": "enderitefenix:diamond_template",
+        "model": { "type": "minecraft:model", "model": "enderitefenix:item/diamond_template" }
+      },
+      {
+        "when": "enderitefenix:sculk_template",
+        "model": { "type": "minecraft:model", "model": "enderitefenix:item/sculk_template" }
+      },
+      {
+        "when": "enderitefenix:template",
+        "model": { "type": "minecraft:model", "model": "enderitefenix:item/template" }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/netherite_upgrade_smithing_template"
+    }
+  }
+}

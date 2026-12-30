@@ -1,0 +1,495 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "cases": [
+      {
+        "when": "iron_barrel_closed",
+        "model": {
+          "type": "minecraft:model",
+          "model": "chestpackfenix:block/iron_barrel"
+        }
+      },
+      {
+        "when": "iron_barrel_open",
+        "model": {
+          "type": "minecraft:model",
+          "model": "chestpackfenix:block/iron_barrel_open"
+        }
+      },
+      {
+        "when": "iron_ender_chest_body",
+        "model": {
+          "type": "minecraft:model",
+          "model": "chestpackfenix:block/iron_ender_chest_body"
+        }
+      },
+      {
+        "when": "iron_ender_chest_lid",
+        "model": {
+          "type": "minecraft:model",
+          "model": "chestpackfenix:block/iron_ender_chest_lid"
+        }
+      },
+      {
+        "when": "gold_barrel_closed",
+        "model": {
+          "type": "minecraft:model",
+          "model": "chestpackfenix:block/gold_barrel"
+        }
+      },
+      {
+        "when": "gold_barrel_open",
+        "model": {
+          "type": "minecraft:model",
+          "model": "chestpackfenix:block/gold_barrel_open"
+        }
+      },
+      {
+        "when": "gold_ender_chest_body",
+        "model": {
+          "type": "minecraft:model",
+          "model": "chestpackfenix:block/gold_ender_chest_body"
+        }
+      },
+      {
+        "when": "gold_ender_chest_lid",
+        "model": {
+          "type": "minecraft:model",
+          "model": "chestpackfenix:block/gold_ender_chest_lid"
+        }
+      },
+      {
+        "when": "diamond_barrel_closed",
+        "model": {
+          "type": "minecraft:model",
+          "model": "chestpackfenix:block/diamond_barrel"
+        }
+      },
+      {
+        "when": "diamond_barrel_open",
+        "model": {
+          "type": "minecraft:model",
+          "model": "chestpackfenix:block/diamond_barrel_open"
+        }
+      },
+      {
+        "when": "diamond_ender_chest_body",
+        "model": {
+          "type": "minecraft:model",
+          "model": "chestpackfenix:block/diamond_ender_chest_body"
+        }
+      },
+      {
+        "when": "diamond_ender_chest_lid",
+        "model": {
+          "type": "minecraft:model",
+          "model": "chestpackfenix:block/diamond_ender_chest_lid"
+        }
+      },
+      {
+        "when": "iron_body",
+        "model": {
+          "type": "minecraft:model",
+          "model": "chestpackfenix:block/iron_chest_body"
+        }
+      },
+      {
+        "when": "iron_lid",
+        "model": {
+          "type": "minecraft:model",
+          "model": "chestpackfenix:block/iron_chest_lid"
+        }
+      },
+      {
+        "when": "gold_body",
+        "model": {
+          "type": "minecraft:model",
+          "model": "chestpackfenix:block/gold_chest_body"
+        }
+      },
+      {
+        "when": "gold_lid",
+        "model": {
+          "type": "minecraft:model",
+          "model": "chestpackfenix:block/gold_chest_lid"
+        }
+      },
+      {
+        "when": "diamond_body",
+        "model": {
+          "type": "minecraft:model",
+          "model": "chestpackfenix:block/diamond_chest_body"
+        }
+      },
+      {
+        "when": "diamond_lid",
+        "model": {
+          "type": "minecraft:model",
+          "model": "chestpackfenix:block/diamond_chest_lid"
+        }
+      },
+      {
+        "when": "iron_shulker_box_base",
+        "model": {
+          "type": "minecraft:model",
+          "model": "chestpackfenix:block/iron_shulker_box_base"
+        }
+      },
+      {
+        "when": "iron_shulker_box_lid",
+        "model": {
+          "type": "minecraft:model",
+          "model": "chestpackfenix:block/iron_shulker_box_lid"
+        }
+      },
+      {
+        "when": "gold_shulker_box_base",
+        "model": {
+          "type": "minecraft:model",
+          "model": "chestpackfenix:block/gold_shulker_box_base"
+        }
+      },
+      {
+        "when": "gold_shulker_box_lid",
+        "model": {
+          "type": "minecraft:model",
+          "model": "chestpackfenix:block/gold_shulker_box_lid"
+        }
+      },
+      {
+        "when": "diamond_shulker_box_base",
+        "model": {
+          "type": "minecraft:model",
+          "model": "chestpackfenix:block/diamond_shulker_box_base"
+        }
+      },
+      {
+        "when": "diamond_shulker_box_lid",
+        "model": {
+          "type": "minecraft:model",
+          "model": "chestpackfenix:block/diamond_shulker_box_lid"
+        }
+      },
+      {
+        "when": "iron_trapped_chest_body",
+        "model": {
+          "type": "minecraft:model",
+          "model": "chestpackfenix:block/iron_trapped_chest_body"
+        }
+      },
+      {
+        "when": "iron_trapped_chest_lid",
+        "model": {
+          "type": "minecraft:model",
+          "model": "chestpackfenix:block/iron_trapped_chest_lid"
+        }
+      },
+      {
+        "when": "gold_trapped_chest_body",
+        "model": {
+          "type": "minecraft:model",
+          "model": "chestpackfenix:block/gold_trapped_chest_body"
+        }
+      },
+      {
+        "when": "gold_trapped_chest_lid",
+        "model": {
+          "type": "minecraft:model",
+          "model": "chestpackfenix:block/gold_trapped_chest_lid"
+        }
+      },
+      {
+        "when": "diamond_trapped_chest_body",
+        "model": {
+          "type": "minecraft:model",
+          "model": "chestpackfenix:block/diamond_trapped_chest_body"
+        }
+      },
+      {
+        "when": "diamond_trapped_chest_lid",
+        "model": {
+          "type": "minecraft:model",
+          "model": "chestpackfenix:block/diamond_trapped_chest_lid"
+        }
+      },
+      {
+        "when": "iron_boat_chest",
+        "model": {
+          "type": "minecraft:model",
+          "model": "chestpackfenix:block/iron_boat_chest"
+        }
+      },
+      {
+        "when": "gold_boat_chest",
+        "model": {
+          "type": "minecraft:model",
+          "model": "chestpackfenix:block/gold_boat_chest"
+        }
+      },
+      {
+        "when": "diamond_boat_chest",
+        "model": {
+          "type": "minecraft:model",
+          "model": "chestpackfenix:block/diamond_boat_chest"
+        }
+      },
+      {
+        "when": "horse_normal",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:special",
+              "base": "chestpackfenix:item/horse_chest_right",
+              "model": { "type": "minecraft:chest", "texture": "minecraft:normal" }
+            },
+            {
+              "type": "minecraft:special",
+              "base": "chestpackfenix:item/horse_chest_left",
+              "model": { "type": "minecraft:chest", "texture": "minecraft:normal" }
+            }
+          ]
+        }
+      },
+      {
+        "when": "horse_iron",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:special",
+              "base": "chestpackfenix:item/horse_chest_right",
+              "model": { "type": "minecraft:chest", "texture": "chestpackfenix:iron" }
+            },
+            {
+              "type": "minecraft:special",
+              "base": "chestpackfenix:item/horse_chest_left",
+              "model": { "type": "minecraft:chest", "texture": "chestpackfenix:iron" }
+            }
+          ]
+        }
+      },
+      {
+        "when": "horse_gold",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:special",
+              "base": "chestpackfenix:item/horse_chest_right",
+              "model": { "type": "minecraft:chest", "texture": "chestpackfenix:gold" }
+            },
+            {
+              "type": "minecraft:special",
+              "base": "chestpackfenix:item/horse_chest_left",
+              "model": { "type": "minecraft:chest", "texture": "chestpackfenix:gold" }
+            }
+          ]
+        }
+      },
+      {
+        "when": "horse_diamond",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:special",
+              "base": "chestpackfenix:item/horse_chest_right",
+              "model": { "type": "minecraft:chest", "texture": "chestpackfenix:diamond" }
+            },
+            {
+              "type": "minecraft:special",
+              "base": "chestpackfenix:item/horse_chest_left",
+              "model": { "type": "minecraft:chest", "texture": "chestpackfenix:diamond" }
+            }
+          ]
+        }
+      },
+      {
+        "when": "camel_normal",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:special",
+              "base": "chestpackfenix:item/camel_chest_right",
+              "model": { "type": "minecraft:chest", "texture": "minecraft:normal" }
+            },
+            {
+              "type": "minecraft:special",
+              "base": "chestpackfenix:item/camel_chest_left",
+              "model": { "type": "minecraft:chest", "texture": "minecraft:normal" }
+            }
+          ]
+        }
+      },
+      {
+        "when": "camel_iron",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:special",
+              "base": "chestpackfenix:item/camel_chest_right",
+              "model": { "type": "minecraft:chest", "texture": "chestpackfenix:iron" }
+            },
+            {
+              "type": "minecraft:special",
+              "base": "chestpackfenix:item/camel_chest_left",
+              "model": { "type": "minecraft:chest", "texture": "chestpackfenix:iron" }
+            }
+          ]
+        }
+      },
+      {
+        "when": "camel_gold",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:special",
+              "base": "chestpackfenix:item/camel_chest_right",
+              "model": { "type": "minecraft:chest", "texture": "chestpackfenix:gold" }
+            },
+            {
+              "type": "minecraft:special",
+              "base": "chestpackfenix:item/camel_chest_left",
+              "model": { "type": "minecraft:chest", "texture": "chestpackfenix:gold" }
+            }
+          ]
+        }
+      },
+      {
+        "when": "camel_diamond",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:special",
+              "base": "chestpackfenix:item/camel_chest_right",
+              "model": { "type": "minecraft:chest", "texture": "chestpackfenix:diamond" }
+            },
+            {
+              "type": "minecraft:special",
+              "base": "chestpackfenix:item/camel_chest_left",
+              "model": { "type": "minecraft:chest", "texture": "chestpackfenix:diamond" }
+            }
+          ]
+        }
+      },
+      {
+        "when": "donkey_iron",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:special",
+              "base": "chestpackfenix:item/donkey_chest_right",
+              "model": { "type": "minecraft:chest", "texture": "chestpackfenix:iron" }
+            },
+            {
+              "type": "minecraft:special",
+              "base": "chestpackfenix:item/donkey_chest_left",
+              "model": { "type": "minecraft:chest", "texture": "chestpackfenix:iron" }
+            }
+          ]
+        }
+      },
+      {
+        "when": "donkey_gold",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:special",
+              "base": "chestpackfenix:item/donkey_chest_right",
+              "model": { "type": "minecraft:chest", "texture": "chestpackfenix:gold" }
+            },
+            {
+              "type": "minecraft:special",
+              "base": "chestpackfenix:item/donkey_chest_left",
+              "model": { "type": "minecraft:chest", "texture": "chestpackfenix:gold" }
+            }
+          ]
+        }
+      },
+      {
+        "when": "donkey_diamond",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:special",
+              "base": "chestpackfenix:item/donkey_chest_right",
+              "model": { "type": "minecraft:chest", "texture": "chestpackfenix:diamond" }
+            },
+            {
+              "type": "minecraft:special",
+              "base": "chestpackfenix:item/donkey_chest_left",
+              "model": { "type": "minecraft:chest", "texture": "chestpackfenix:diamond" }
+            }
+          ]
+        }
+      },
+      {
+        "when": "mule_iron",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:special",
+              "base": "chestpackfenix:item/mule_chest_right",
+              "model": { "type": "minecraft:chest", "texture": "chestpackfenix:iron" }
+            },
+            {
+              "type": "minecraft:special",
+              "base": "chestpackfenix:item/mule_chest_left",
+              "model": { "type": "minecraft:chest", "texture": "chestpackfenix:iron" }
+            }
+          ]
+        }
+      },
+      {
+        "when": "mule_gold",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:special",
+              "base": "chestpackfenix:item/mule_chest_right",
+              "model": { "type": "minecraft:chest", "texture": "chestpackfenix:gold" }
+            },
+            {
+              "type": "minecraft:special",
+              "base": "chestpackfenix:item/mule_chest_left",
+              "model": { "type": "minecraft:chest", "texture": "chestpackfenix:gold" }
+            }
+          ]
+        }
+      },
+      {
+        "when": "mule_diamond",
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:special",
+              "base": "chestpackfenix:item/mule_chest_right",
+              "model": { "type": "minecraft:chest", "texture": "chestpackfenix:diamond" }
+            },
+            {
+              "type": "minecraft:special",
+              "base": "chestpackfenix:item/mule_chest_left",
+              "model": { "type": "minecraft:chest", "texture": "chestpackfenix:diamond" }
+            }
+          ]
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/air"
+    }
+  }
+}

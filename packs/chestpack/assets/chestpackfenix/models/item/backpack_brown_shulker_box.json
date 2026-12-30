@@ -1,0 +1,15 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "chestpackfenix:item/backpack_brown_shulker_box"
+  },
+  "display": {
+    "firstperson_lefthand": {
+      "translation": [
+        80,
+        0,
+        0
+      ]
+    }
+  }
+}

@@ -1,0 +1,344 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:display_context",
+    "cases": [
+      {
+        "when": [
+          "gui",
+          "fixed"
+        ],
+        "model": {
+          "type": "minecraft:composite",
+          "models": [
+            {
+              "type": "minecraft:select",
+              "property": "minecraft:custom_model_data",
+              "cases": [
+                {
+                  "when": "black_shulker_box",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "chestpackfenix:item/backpack_black_shulker_box"
+                  }
+                },
+                {
+                  "when": "blue_shulker_box",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "chestpackfenix:item/backpack_blue_shulker_box"
+                  }
+                },
+                {
+                  "when": "brown_shulker_box",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "chestpackfenix:item/backpack_brown_shulker_box"
+                  }
+                },
+                {
+                  "when": "cyan_shulker_box",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "chestpackfenix:item/backpack_cyan_shulker_box"
+                  }
+                },
+                {
+                  "when": "gray_shulker_box",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "chestpackfenix:item/backpack_gray_shulker_box"
+                  }
+                },
+                {
+                  "when": "green_shulker_box",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "chestpackfenix:item/backpack_green_shulker_box"
+                  }
+                },
+                {
+                  "when": "light_blue_shulker_box",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "chestpackfenix:item/backpack_light_blue_shulker_box"
+                  }
+                },
+                {
+                  "when": "light_gray_shulker_box",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "chestpackfenix:item/backpack_light_gray_shulker_box"
+                  }
+                },
+                {
+                  "when": "lime_shulker_box",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "chestpackfenix:item/backpack_lime_shulker_box"
+                  }
+                },
+                {
+                  "when": "magenta_shulker_box",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "chestpackfenix:item/backpack_magenta_shulker_box"
+                  }
+                },
+                {
+                  "when": "orange_shulker_box",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "chestpackfenix:item/backpack_orange_shulker_box"
+                  }
+                },
+                {
+                  "when": "pink_shulker_box",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "chestpackfenix:item/backpack_pink_shulker_box"
+                  }
+                },
+                {
+                  "when": "purple_shulker_box",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "chestpackfenix:item/backpack_purple_shulker_box"
+                  }
+                },
+                {
+                  "when": "red_shulker_box",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "chestpackfenix:item/backpack_red_shulker_box"
+                  }
+                },
+                {
+                  "when": "shulker_box",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "chestpackfenix:item/backpack_shulker_box"
+                  }
+                },
+                {
+                  "when": "white_shulker_box",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "chestpackfenix:item/backpack_white_shulker_box"
+                  }
+                },
+                {
+                  "when": "yellow_shulker_box",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "chestpackfenix:item/backpack_yellow_shulker_box"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:model",
+                "model": "chestpackfenix:item/backpack_shulker_box"
+              }
+            },
+            {
+              "type": "minecraft:select",
+              "property": "minecraft:custom_model_data",
+              "index": 1,
+              "cases": [
+                {
+                  "when": "iron",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "chestpackfenix:item/backpack_iron_shulker_box_trim"
+                  }
+                },
+                {
+                  "when": "gold",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "chestpackfenix:item/backpack_gold_shulker_box_trim"
+                  }
+                },
+                {
+                  "when": "diamond",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "chestpackfenix:item/backpack_diamond_shulker_box_trim"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:empty"
+              }
+            }
+          ]
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:composite",
+      "models": [
+        {
+          "type": "minecraft:select",
+          "property": "minecraft:custom_model_data",
+          "cases": [
+            {
+              "when": "black_shulker_box",
+              "model": {
+                "type": "minecraft:model",
+                "model": "chestpackfenix:item/worn_black_shulker_box"
+              }
+            },
+            {
+              "when": "blue_shulker_box",
+              "model": {
+                "type": "minecraft:model",
+                "model": "chestpackfenix:item/worn_blue_shulker_box"
+              }
+            },
+            {
+              "when": "brown_shulker_box",
+              "model": {
+                "type": "minecraft:model",
+                "model": "chestpackfenix:item/worn_brown_shulker_box"
+              }
+            },
+            {
+              "when": "cyan_shulker_box",
+              "model": {
+                "type": "minecraft:model",
+                "model": "chestpackfenix:item/worn_cyan_shulker_box"
+              }
+            },
+            {
+              "when": "gray_shulker_box",
+              "model": {
+                "type": "minecraft:model",
+                "model": "chestpackfenix:item/worn_gray_shulker_box"
+              }
+            },
+            {
+              "when": "green_shulker_box",
+              "model": {
+                "type": "minecraft:model",
+                "model": "chestpackfenix:item/worn_green_shulker_box"
+              }
+            },
+            {
+              "when": "light_blue_shulker_box",
+              "model": {
+                "type": "minecraft:model",
+                "model": "chestpackfenix:item/worn_light_blue_shulker_box"
+              }
+            },
+            {
+              "when": "light_gray_shulker_box",
+              "model": {
+                "type": "minecraft:model",
+                "model": "chestpackfenix:item/worn_light_gray_shulker_box"
+              }
+            },
+            {
+              "when": "lime_shulker_box",
+              "model": {
+                "type": "minecraft:model",
+                "model": "chestpackfenix:item/worn_lime_shulker_box"
+              }
+            },
+            {
+              "when": "magenta_shulker_box",
+              "model": {
+                "type": "minecraft:model",
+                "model": "chestpackfenix:item/worn_magenta_shulker_box"
+              }
+            },
+            {
+              "when": "orange_shulker_box",
+              "model": {
+                "type": "minecraft:model",
+                "model": "chestpackfenix:item/worn_orange_shulker_box"
+              }
+            },
+            {
+              "when": "pink_shulker_box",
+              "model": {
+                "type": "minecraft:model",
+                "model": "chestpackfenix:item/worn_pink_shulker_box"
+              }
+            },
+            {
+              "when": "purple_shulker_box",
+              "model": {
+                "type": "minecraft:model",
+                "model": "chestpackfenix:item/worn_purple_shulker_box"
+              }
+            },
+            {
+              "when": "red_shulker_box",
+              "model": {
+                "type": "minecraft:model",
+                "model": "chestpackfenix:item/worn_red_shulker_box"
+              }
+            },
+            {
+              "when": "shulker_box",
+              "model": {
+                "type": "minecraft:model",
+                "model": "chestpackfenix:item/worn_shulker_box"
+              }
+            },
+            {
+              "when": "white_shulker_box",
+              "model": {
+                "type": "minecraft:model",
+                "model": "chestpackfenix:item/worn_white_shulker_box"
+              }
+            },
+            {
+              "when": "yellow_shulker_box",
+              "model": {
+                "type": "minecraft:model",
+                "model": "chestpackfenix:item/worn_yellow_shulker_box"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "chestpackfenix:item/worn_shulker_box"
+          }
+        },
+        {
+          "type": "minecraft:select",
+          "property": "minecraft:custom_model_data",
+          "index": 1,
+          "cases": [
+            {
+              "when": "iron",
+              "model": {
+                "type": "minecraft:model",
+                "model": "chestpackfenix:item/worn_iron_shulker_box_trim"
+              }
+            },
+            {
+              "when": "gold",
+              "model": {
+                "type": "minecraft:model",
+                "model": "chestpackfenix:item/worn_gold_shulker_box_trim"
+              }
+            },
+            {
+              "when": "diamond",
+              "model": {
+                "type": "minecraft:model",
+                "model": "chestpackfenix:item/worn_diamond_shulker_box_trim"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:empty"
+          }
+        }
+      ]
+    }
+  }
+}

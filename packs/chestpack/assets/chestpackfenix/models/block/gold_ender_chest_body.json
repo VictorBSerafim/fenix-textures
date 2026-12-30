@@ -1,0 +1,7 @@
+{
+  "parent": "chestpackfenix:block/iron_chest_body",
+  "textures": {
+    "chest": "chestpackfenix:block/gold_ender_chest",
+    "particle": "chestpackfenix:block/gold_ender_chest"
+  }
+}

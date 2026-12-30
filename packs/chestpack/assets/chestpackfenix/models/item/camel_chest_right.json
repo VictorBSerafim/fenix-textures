@@ -1,0 +1,10 @@
+{
+  "parent": "minecraft:item/chest",
+  "display": {
+    "head": {
+      "rotation": [0, 90, 0],
+      "translation": [14.4, -50.2857, -15.52],
+      "scale": [0.9143, 0.9143, 0.3429]
+    }
+  }
+}

@@ -1,0 +1,120 @@
+{
+	"credit": "Backpack model by RedSyven (Chestpack Backpacks, MIT)",
+	"textures": {
+		"0": "chestpackfenix:block/iron_barrel_bottom",
+		"1": "chestpackfenix:block/iron_barrel_side",
+		"2": "chestpackfenix:block/iron_barrel_top",
+		"4": "chestpackfenix:block/backpack_2",
+		"5": "chestpackfenix:block/backback_front",
+		"6": "chestpackfenix:block/backback_left",
+		"7": "chestpackfenix:block/backback_right",
+		"particle": "chestpackfenix:block/iron_barrel_bottom"
+	},
+	"elements": [
+		{
+			"name": "container",
+			"from": [0, 1, 0],
+			"to": [16, 17, 16],
+			"rotation": {"angle": 0, "axis": "y", "origin": [0, 1, 0]},
+			"faces": {
+				"north": {"uv": [0, 0, 16, 16], "texture": "#1"},
+				"east": {"uv": [0, 0, 16, 16], "texture": "#1"},
+				"south": {"uv": [0, 0, 16, 16], "texture": "#1"},
+				"west": {"uv": [0, 0, 16, 16], "texture": "#1"},
+				"up": {"uv": [0, 0, 16, 16], "texture": "#2"},
+				"down": {"uv": [0, 0, 16, 16], "texture": "#0"}
+			}
+		},
+		{
+			"from": [-1.01, -0.01, -1.01],
+			"to": [17.01, 14.01, 0.01],
+			"rotation": {"angle": 0, "axis": "y", "origin": [-1, 0, -1]},
+			"faces": {
+				"north": {"uv": [0, 3.55556, 16, 16], "texture": "#4"},
+				"east": {"uv": [0.88889, 3.55556, 2, 16], "texture": "#4"},
+				"south": {"uv": [0, 3.55556, 16, 16], "texture": "#4"},
+				"west": {"uv": [0.88889, 3.55556, 2, 16], "texture": "#4"},
+				"up": {"uv": [0, 0, 16, 1.11111], "texture": "#4"},
+				"down": {"uv": [0, 0, 16, 1.11111], "texture": "#4"}
+			}
+		},
+		{
+			"from": [11, 5, -3],
+			"to": [15, 15, -1],
+			"rotation": {"angle": 0, "axis": "y", "origin": [11, 5, -3]},
+			"faces": {
+				"north": {"uv": [11.55556, 6.22222, 15.11111, 15.11111], "texture": "#4"},
+				"east": {"uv": [14.22222, 0, 16, 8.88889], "texture": "#4"},
+				"south": {"uv": [4.44444, 1.77778, 8, 10.66667], "texture": "#4"},
+				"west": {"uv": [13.33333, 0, 15.11111, 8.88889], "texture": "#4"},
+				"up": {"uv": [0, 0, 4, 2], "texture": "#4"},
+				"down": {"uv": [6.22222, 14.22222, 9.77778, 16], "texture": "#4"}
+			}
+		},
+		{
+			"from": [1, 5, -3],
+			"to": [5, 15, -1],
+			"rotation": {"angle": 0, "axis": "y", "origin": [1, 5, -3]},
+			"faces": {
+				"north": {"uv": [0, 1.77778, 3.55556, 10.66667], "texture": "#4"},
+				"east": {"uv": [14.22222, 0, 16, 8.88889], "texture": "#4"},
+				"south": {"uv": [4.44444, 1.77778, 8, 10.66667], "texture": "#4"},
+				"west": {"uv": [13.33333, 0, 15.11111, 8.88889], "texture": "#4"},
+				"up": {"uv": [0, 0, 4, 2], "texture": "#4"},
+				"down": {"uv": [6.22222, 14.22222, 9.77778, 16], "texture": "#4"}
+			}
+		},
+		{
+			"name": "tray",
+			"from": [-1, 0, -1],
+			"to": [17, 18, 17],
+			"rotation": {"angle": 0, "axis": "y", "origin": [-1, 0, -1]},
+			"faces": {
+				"east": {"uv": [0, 0, 16, 16], "texture": "#6"},
+				"south": {"uv": [0, 0, 16, 16], "texture": "#5"},
+				"west": {"uv": [0, 0, 16, 16], "texture": "#7"},
+				"down": {"uv": [0, 0, 16, 16], "texture": "#4"}
+			}
+		},
+		{
+			"from": [-1, 6, -1],
+			"to": [17, 6, 17],
+			"rotation": {"angle": 0, "axis": "y", "origin": [-1, 6, -1]},
+			"faces": {
+				"north": {"uv": [0, 0, 16, 0], "texture": "#missing"},
+				"east": {"uv": [0, 0, 16, 0], "texture": "#missing"},
+				"south": {"uv": [0, 0, 16, 0], "texture": "#missing"},
+				"west": {"uv": [0, 0, 16, 0], "texture": "#missing"},
+				"up": {"uv": [0, 0, 16, 16], "texture": "#4"},
+				"down": {"uv": [0, 0, 16, 16], "texture": "#missing"}
+			}
+		}
+	],
+	"display": {
+		"thirdperson_righthand": {
+			"rotation": [69, -150, 0],
+			"translation": [-0.75, 3, -2],
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"thirdperson_lefthand": {
+			"rotation": [75, 0, -3],
+			"translation": [-6, -11.5, 10.75],
+			"scale": [0.75, 0.75, 0.75]
+		},
+		"firstperson_righthand": {
+			"rotation": [0, -180, 0],
+			"translation": [0, 1.75, 0],
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"firstperson_lefthand": {
+			"translation": [80, 0, 0]
+		},
+		"ground": {
+			"translation": [0, 1, 0],
+			"scale": [0.5, 0.5, 0.5]
+		},
+		"head": {
+			"rotation": [0, 180, 0]
+		}
+	}
+}

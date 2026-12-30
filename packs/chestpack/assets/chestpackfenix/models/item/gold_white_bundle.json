@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "minecraft:item/white_bundle",
+    "layer1": "chestpackfenix:item/gold_bundle_overlay"
+  }
+}

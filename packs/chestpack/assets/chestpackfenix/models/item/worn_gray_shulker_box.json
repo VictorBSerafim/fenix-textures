@@ -1,0 +1,8 @@
+{
+  "parent": "chestpackfenix:item/worn_shulker_box",
+  "textures": {
+    "8": "chestpackfenix:block/gray_shulker_box_side",
+    "10": "chestpackfenix:block/gray_shulker_box_side",
+    "11": "chestpackfenix:block/gray_shulker_box_top"
+  }
+}

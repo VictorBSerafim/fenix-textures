@@ -1,0 +1,6 @@
+* text=auto eol=lf
+# Kept byte by byte, so that every clone builds a pack with the same sha1.
+packs/** -text
+pack.mcmeta -text
+*.zip binary
+*.png binary

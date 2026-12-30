@@ -1,0 +1,33 @@
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "minecraft:custom_model_data",
+    "cases": [
+      {
+        "when": "iron",
+        "model": {
+          "type": "minecraft:model",
+          "model": "chestpackfenix:item/iron_jungle_chest_boat"
+        }
+      },
+      {
+        "when": "gold",
+        "model": {
+          "type": "minecraft:model",
+          "model": "chestpackfenix:item/gold_jungle_chest_boat"
+        }
+      },
+      {
+        "when": "diamond",
+        "model": {
+          "type": "minecraft:model",
+          "model": "chestpackfenix:item/diamond_jungle_chest_boat"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/jungle_chest_boat"
+    }
+  }
+}

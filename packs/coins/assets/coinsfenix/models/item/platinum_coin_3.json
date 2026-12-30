@@ -1,0 +1,4 @@
+{
+  "parent": "coinsfenix:item/coin",
+  "textures": { "layer0": "coinsfenix:item/platinum_coin_3" }
+}
